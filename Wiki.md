@@ -1,0 +1,1 @@
+16.10 Þetta leyfir mér ekki lengur að push-a af því að ég reyndi að setja upp lfs
